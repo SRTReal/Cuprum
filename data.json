@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:55:07+00:00",
+  "generated_at": "2026-12-26T02:47:11+00:00",
   "sources": {
     "price": "Yahoo Finance (HG=F, ~15m delayed)",
     "cot": "CFTC disaggregated futures, weekly",
@@ -9,9 +9,9 @@
   },
   "price": {
     "symbol": "HG=F",
-    "last": 5.5135,
-    "change": 0.1025,
-    "change_pct": 1.894,
+    "last": 5.455,
+    "change": 0.044,
+    "change_pct": 0.813,
     "unit": "USD/lb",
     "history": [
       {
@@ -1532,7 +1532,7 @@
       },
       {
         "d": "2026-12-24",
-        "c": 5.5135
+        "c": 5.455
       }
     ]
   },
