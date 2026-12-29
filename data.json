@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:47:11+00:00",
+  "generated_at": "2026-12-29T04:34:37+00:00",
   "sources": {
     "price": "Yahoo Finance (HG=F, ~15m delayed)",
     "cot": "CFTC disaggregated futures, weekly",
@@ -9,23 +9,11 @@
   },
   "price": {
     "symbol": "HG=F",
-    "last": 5.455,
-    "change": 0.044,
-    "change_pct": 0.813,
+    "last": 5.4895,
+    "change": 0.0345,
+    "change_pct": 0.632,
     "unit": "USD/lb",
     "history": [
-      {
-        "d": "2025-06-25",
-        "c": 4.913
-      },
-      {
-        "d": "2025-06-26",
-        "c": 5.0655
-      },
-      {
-        "d": "2025-06-27",
-        "c": 5.0685
-      },
       {
         "d": "2025-06-30",
         "c": 5.03
@@ -1533,6 +1521,10 @@
       {
         "d": "2026-12-24",
         "c": 5.455
+      },
+      {
+        "d": "2026-12-28",
+        "c": 5.4895
       }
     ]
   },
@@ -1676,9 +1668,9 @@
     ]
   },
   "fx": {
-    "EURUSD": 1.0695,
-    "USDCNY": 6.6791,
-    "USDAUD": 1.5345
+    "EURUSD": 1.0677,
+    "USDCNY": 6.6831,
+    "USDAUD": 1.5383
   },
   "inventory": {
     "lme_cu": 185000,
